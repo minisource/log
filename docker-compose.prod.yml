@@ -2,7 +2,7 @@ version: '3.8'
 
 services:
   log-service:
-    image: minisource/log:${VERSION:-latest}
+    image: minisource/log:${TAG:-latest}
     deploy:
       replicas: 2
       resources:

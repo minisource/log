@@ -193,13 +193,21 @@ make test
 
 ### Production
 
-```bash
-# Build Docker image
-make docker-build
+Images are published to [Docker Hub](https://hub.docker.com/orgs/minisource/repositories) on every successful build to `main`.
 
-# Deploy with docker-compose
-docker-compose -f docker-compose.prod.yml up -d
+| Image | Tags |
+|-------|------|
+| `minisource/log` | `latest`, commit SHA |
+
+```bash
+export TAG=latest
+docker compose -f docker-compose.prod.yml up -d
 ```
+
+### GitHub Actions secrets
+
+- `DOCKERHUB_USERNAME` — Docker Hub username
+- `DOCKERHUB_TOKEN` — Docker Hub access token
 
 ## Database Schema
 
