@@ -4,14 +4,12 @@ go 1.24.0
 
 toolchain go1.24.4
 
-replace github.com/minisource/go-common => ../go-common
-
 require (
 	github.com/gofiber/fiber/v2 v2.52.11
 	github.com/gofiber/swagger v1.1.0
 	github.com/google/uuid v1.6.0
 	github.com/joho/godotenv v1.5.1
-	github.com/minisource/go-common v0.0.0-20260206115146-9730b13a3cdf
+	github.com/minisource/go-common v0.0.0-20260605164733-133659073f49
 	github.com/redis/go-redis/v9 v9.7.0
 	github.com/stretchr/testify v1.11.1
 	github.com/swaggo/swag v1.16.4
